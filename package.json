@@ -5,7 +5,7 @@
   "main": "main.js",
   "author": "deadlock-tracker",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/mleeeb/deadlock-tracker.git" },
+  "repository": { "type": "git", "url": "https://github.com/mleeeb/deadlotracker.git" },
   "scripts": {
     "start": "electron .",
     "test": "node test/analysis.test.js",
